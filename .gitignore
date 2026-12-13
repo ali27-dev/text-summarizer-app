@@ -1,0 +1,10 @@
+# Python environments and generated files
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration
+.env
+
+# macOS Finder metadata
+.DS_Store
